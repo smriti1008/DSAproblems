@@ -16,7 +16,6 @@ public:
         {
             return p==q;
         }
-
         bool isleftSame = isSameTree(p->left, q->left);
         bool isrightSame = isSameTree(p->right, q->right);
 

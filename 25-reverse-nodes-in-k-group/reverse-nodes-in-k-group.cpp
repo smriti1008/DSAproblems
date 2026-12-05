@@ -15,6 +15,7 @@ public:
         int count=0;
         while(count<k)
         {
+            
             if(temp==NULL)
             {
                 return head;
